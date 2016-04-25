@@ -1,23 +1,23 @@
 Wizualizacja
--Katarzyna Dziewulska
--Kamilka Lis
--Maciej Kłos
+* -Katarzyna Dziewulska
+* -Kamilka Lis
+* -Maciej Kłos
 
 Samochody
--Karolina Borkowska
--Kinga Staszkiewicz
+* -Karolina Borkowska
+* -Kinga Staszkiewicz
 
 
 Mapa
--Mateusz Morusiewicz
+* -Mateusz Morusiewicz
 
 Skrzyżowania 
--Adam Kowalewski
+* -Adam Kowalewski
 
 
 Światła
--Piotr Kuc
--Jakub Pankiewicz
+* -Piotr Kuc
+* -Jakub Pankiewicz
 
 
 
