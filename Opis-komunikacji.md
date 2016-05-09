@@ -9,7 +9,6 @@ o następnym skrzyżowaniu(ID oraz długość). Dodatkowo wysyłana jest informa
 
 Po zjeździe ze skrzyżowania, samochód wysyła informację o swoim ID i o tym, że pokonał już skrzyżowanie. W tym momencie samochód zmienia topic z którym rozmawia
 oraz kontaktuje się z samochodem, aby sprawdzić, aby nie nasępiło zderzenie
-
 ### Opis komunikacji skrzyżowanie z światłami
 
 Każdy obiekt świateł posiada osobny topic, na który wystawia aktualną stan świateł, czyli dozwolone kierunki. Światła dostarczają informacje o możliwych kierunkach skrętu. 
@@ -23,3 +22,4 @@ Każdy samochód traktujemy jako serwis. Samochód po dostaniu ID poprzedniego s
 ### Wizualizacja
 
 każdy samochód oraz światła publikują swoje dane na potrzeby wizualizacji. Światła wysyłają dokładnie te same dane, co w przypadku komunikacji ze skrzyżowaniami. Samochody natomiast 30 razy na sekundę publikują informację o swoim początkowym skrzyżowaniu oraz końcowym wraz z odległością od początku.
+![](https://raw.githubusercontent.com/Katarzyna9527/ANRO_projekt/master/schema.png)
