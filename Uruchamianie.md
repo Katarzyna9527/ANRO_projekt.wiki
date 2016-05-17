@@ -7,7 +7,6 @@
 5. Uruchamiamy skrypt przygotowany przez Mateusza `roslaunch crossings envi.launch`.
 6. Uruchamiamy node Maćka `rosrun vizualization vizualization_node`.
 7.  Uruchamiamy mapę dziewczyn `roslaunch vizualization display.launch`.
-8. Dodajemy MarkerArray i wybieramy z listy dostępnych te, które zawierają `lightbulb` oraz `visulalization`
-9. Dodajemy samochody. 
-10. Wersja Kingi `rosrun cars cars_node`.
-11. Wersja Karoliny `rosrun car car_node`.
+8. Dodajemy samochody. 
+9. Wersja Kingi `rosrun cars cars_node`.
+10. Wersja Karoliny `rosrun car car_node`.
