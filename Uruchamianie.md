@@ -12,13 +12,13 @@
 
 ### Szybkie uruchomienie
 
-1. `git clone https://github.com/Katarzyna9527/ANRO_projekt; cd ANRO_projekt; source /opt/ros/jade/setup.bash; catkin_make; source devel/setup.bash; roslaunch anro envi.launch'.
+1. `git clone https://github.com/Katarzyna9527/ANRO_projekt; cd ANRO_projekt; source /opt/ros/jade/setup.bash; catkin_make; source devel/setup.bash; roslaunch anro envi.launch`.
 2. `source devel/setup.bash; roslaunch anro display.launch`.
 3. `source devel/setup.bash; rosrun anro cars_generator.py 2 7`.
 
 
 ### Szybkie uruchomienie dla osób z problemami kompilacji
 
-1. `git clone https://github.com/Katarzyna9527/ANRO_projekt; cd ANRO_projekt; source /opt/ros/jade/setup.bash; for i in {1..20}; do catkin_make; done; source devel/setup.bash; roslaunch anro envi.launch'.
+1. `git clone https://github.com/Katarzyna9527/ANRO_projekt; cd ANRO_projekt; source /opt/ros/jade/setup.bash; for i in {1..20}; do catkin_make; done; source devel/setup.bash; roslaunch anro envi.launch`.
 2. `source devel/setup.bash; roslaunch anro display.launch`.
 3. `source devel/setup.bash; rosrun anro cars_generator.py 2 7`.
