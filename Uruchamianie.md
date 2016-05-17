@@ -6,8 +6,8 @@
 4. (Zalecany podpunkt) Uruchamiamy polecenie `source devel/setup.bash` w katalogu ANRO_projekt.
 5. Uruchamiamy skrypt przygotowany przez Mateusza `roslaunch crossings envi.launch`.
 6. Uruchamiamy node Maćka `rosrun vizualization vizualization_node`.
-7  Uruchamiamy mapę dziewczyn `roslaunch vizualization display.launch`.
+7.  Uruchamiamy mapę dziewczyn `roslaunch vizualization display.launch`.
 8. Dodajemy MarkerArray i wybieramy z listy dostępnych te, które zawierają `lightbulb` oraz `visulalization`
 9. Dodajemy samochody. 
-9a. Wersja Kingii `rosrun cars cars_node`.
-9b. Wersja Karoliny `rosrun car car_node`.
+10. Wersja Kingi `rosrun cars cars_node`.
+11. Wersja Karoliny `rosrun car car_node`.
