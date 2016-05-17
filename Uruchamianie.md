@@ -4,9 +4,8 @@
 2. Przechodzimy do katalogu `ANRO_projekt`.
 3. Wpisujemy w konsoli kod `source /opt/ros/jade/setup.bash; catkin_make`. Polecenie te kompiluje nasze zasoby.
 4. (Zalecany podpunkt) Uruchamiamy polecenie `source devel/setup.bash` w katalogu ANRO_projekt.
-5. Uruchamiamy skrypt przygotowany przez Mateusza `roslaunch crossings envi.launch`.
-6. Uruchamiamy node Maćka `rosrun vizualization vizualization_node`.
-7.  Uruchamiamy mapę dziewczyn `roslaunch vizualization display.launch`.
-8. Dodajemy samochody. 
-9. Wersja Kingi `rosrun cars cars_node`.
-10. Wersja Karoliny `rosrun car car_node`.
+5. Uruchamiamy skrypt `roslaunch crossings envi.launch`.
+6. Uruchamiamy skrypt `roslaunch vizualization display.launch`.
+7. Dodajemy samochody. 
+8. Wersja Kingi `rosrun cars cars_node`.
+9. Wersja Karoliny `rosrun car car_node`.
