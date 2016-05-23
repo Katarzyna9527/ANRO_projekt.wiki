@@ -2,7 +2,7 @@
 
 1. Pobieramy najnowsze źródła poleceniem `git clone https://github.com/Katarzyna9527/ANRO_projekt`.
 2. Przechodzimy do katalogu `ANRO_projekt`.
-3. Pobieramy osobno struktury samochodów 'git clone https://github.com/bopazyn/anro_meshes src/vizualization/meshes`.
+3. Pobieramy osobno struktury samochodów `git clone https://github.com/bopazyn/anro_meshes src/vizualization/meshes`.
 3. Wpisujemy w konsoli kod `source /opt/ros/jade/setup.bash; catkin_make -j1`. Polecenie te kompiluje nasze zasoby.
 4. (Zalecany podpunkt) Uruchamiamy polecenie `source devel/setup.bash` w katalogu ANRO_projekt.
 5. Uruchamiamy skrypt `roslaunch anro envi.launch`.
