@@ -1,3 +1,6 @@
+UWAGA Działamy na branchu msg_one
+
+
 ### Uruchamianie środowiska
 
 1. Pobieramy najnowsze źródła poleceniem `git clone https://github.com/Katarzyna9527/ANRO_projekt`.
