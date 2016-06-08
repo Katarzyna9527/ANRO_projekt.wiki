@@ -59,7 +59,7 @@ AutoAutoReq
 AutoAutoResponse
 {
 
-	Int32 distance;
+	Float32 distance;
 }
 
 Jak opuścił drogę samochód do wysyła info tym, którzy się pytali.
@@ -71,7 +71,7 @@ Potem nasłuchuje topicu, do którego piszą samochody
 	Int16 autoID;			//ID samochodu
 	Int16 startCrossID; 		//poczatkowe skrzyżowanie
 	Int16 endCrossID		//końcowe skrzyżowanie
-	Int32 distance;			//pokonany dystans
+	Float32 distance;		//pokonany dystans
 }
 
 
