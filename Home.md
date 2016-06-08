@@ -1,4 +1,4 @@
-# Termin ostateczny 9 maja 2016
+# Termin ostateczny 9 czerwca 2016
 
 ## Założenia projektowe
 
