@@ -26,6 +26,7 @@ State
 
 LightState
 {
+
 	State n;
 	State e;
 	State s;
