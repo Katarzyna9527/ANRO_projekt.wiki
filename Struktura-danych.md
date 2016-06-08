@@ -2,8 +2,9 @@ Struktura danych
 
 Mapa => Światła przy inicjalizacji oraz Mapa => Skrzyżowanie przy inicjalizacji
 
-LightNode 
+LightNode
 {
+
 	int16 ID;
 	int16[] neighboursID; //zawsze 4 elementowy
 	int16[] lenghts;//zawsze 4 elementowy
@@ -16,6 +17,7 @@ Podczas pracy skrzyżowania i świateł, te drugie publikują na topic “lights
 
 State
 { 
+
 	Bool A;	// czy możesz przejchać do A
 	Bool B;	// czy możesz przejechać do B
 	Bool C;
@@ -34,6 +36,7 @@ W związku z moim błędem i połączeniu miliona koncepcji na raz oraz złym zr
 
 AutoCrossMessage
 {
+
 	Int16 autoID;			//samochód  zgłaszający albo do którego kierowana jest odpowiedź
 	Int16 direction;		//przy pierwszym zapytaniu = -1
 	Int16 previousCrossID;
@@ -45,13 +48,17 @@ AutoCrossMessage
 }
 
 Samochód =>samochód  //sprawdzić czy nie gadam z samym sobą 
+
 AutoAutoReq
 {
+
 	Int16 startCrossID;
 	Int16 endCrossID;
 }
+
 AutoAutoResponse
 {
+
 	Int32 distance;
 }
 
@@ -60,6 +67,7 @@ Jak opuścił drogę samochód do wysyła info tym, którzy się pytali.
 Wizualizacja pobiera mapę na początku
 Potem nasłuchuje topicu, do którego piszą samochody
 {
+
 	Int16 autoID;			//ID samochodu
 	Int16 startCrossID; 		//poczatkowe skrzyżowanie
 	Int16 endCrossID		//końcowe skrzyżowanie
