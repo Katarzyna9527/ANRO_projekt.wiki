@@ -8,8 +8,7 @@
 5. Uruchamiamy skrypt `roslaunch anro envi.launch`.
 6. Uruchamiamy skrypt `roslaunch anro display.launch`.
 7. Dodajemy samochody. 
-8. Wersja Kingi `rosrun cars cars_node`. A generator `rosrun anro cars_generator.py X Y`, gdzie X to liczba samochodów, a Y to czas pojawienia się nowego.
-9. Wersja Karoliny `rosrun car car_node`.
+8. Generator `rosrun anro cars_generator.py X Y`, gdzie X to liczba samochodów, a Y to czas pojawienia się nowego.
 
 ### Szybkie uruchomienie
 
